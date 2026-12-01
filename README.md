@@ -50,14 +50,3 @@ Honest differences: no joint training of retriever and generator, and sparse rat
     python main.py index
     python main.py ask "What did the Fed say about inflation expectations?"
 
-## Roadmap
-
-- [x] Polite crawler -> SQLite
-- [x] 100-word chunking + BM25 retrieval
-- [x] Prompt assembly with passage citations
-- [ ] Plug in a generator (`rag.generate`)
-- [ ] PDF ingestion
-- [ ] Dense retriever + FAISS; BM25 vs dense comparison
-- [ ] Evaluation: ~30 hand-written questions with known source passages, measure retrieval recall@k
-- [ ] Store publication date and institution as metadata; filter retrieval by date range
-- [ ] RAG-Sequence-style marginalisation or a reranker
