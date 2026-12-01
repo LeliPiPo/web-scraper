@@ -1,0 +1,5 @@
+# One seed URL per line. Crawl stays inside the seeds' domains.
+# Verify these still resolve before a real run.
+https://www.federalreserve.gov/newsevents/pressreleases.htm
+https://www.ecb.europa.eu/press/pr/html/index.en.html
+https://www.bankofengland.co.uk/news
